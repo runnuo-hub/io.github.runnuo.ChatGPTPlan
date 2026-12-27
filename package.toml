@@ -1,0 +1,11 @@
+schema = 1
+id = "com.hihusky.ChatGPTPlan"
+runtime_id = "chatgpt-plan"
+kind = "provider"
+version = "0.0.1"
+target = "linux-x86_64"
+digest = "099d30edde490b6f3b0319df571cdc92bf11df8a2597b14b920127dafedaf0f8"
+
+[files]
+"provider.toml" = "f53c6f89a0a360b3626f45c4f954092b534745fdfe7a07675936321cf8e3bfce"
+"plugin.wasm" = "b8e87803ab56fe2af691ccc353afd569c2ee8e009f1f9305692a885b83c0c5b9"
