@@ -1,5 +1,5 @@
 schema = 1
-id = "com.hihusky.ChatGPTPlan"
+id = "io.github.runnuo.ChatGPTPlan"
 name = "ChatGPT Plan"
 summary = "Access models through a ChatGPT plan using Codex with PKCE OAuth and live model discovery"
-developer = "com.hihusky"
+developer = "io.github.runnuo"

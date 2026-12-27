@@ -1,5 +1,5 @@
 schema = 1
-id = "com.hihusky.ChatGPTPlan"
+id = "io.github.runnuo.ChatGPTPlan"
 runtime_id = "chatgpt-plan"
 kind = "provider"
 version = "0.0.1"
